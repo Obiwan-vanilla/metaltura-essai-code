@@ -1,0 +1,16 @@
+name: EssaiCode
+instanceOf: Core:Model
+elements:
+  - name: Note
+    instanceOf: Core:Class
+    extends:
+      - Core:Element
+    validations:
+      - name: essai
+        instanceOf: Core:Validation
+        execute: |
+          export default function (element: any) {
+            return [{ element, message: 'Essai PLAT-1893 : le code de EssaiCode a tourné' }]
+          }
+  - name: une
+    instanceOf: EssaiCode:Note
