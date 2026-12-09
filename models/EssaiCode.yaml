@@ -10,7 +10,7 @@ elements:
         instanceOf: Core:Validation
         execute: |
           export default function (element: any) {
-            return [{ element, message: 'Essai PLAT-1893 : le code de EssaiCode a tourné' }]
+            return [{ element, propertyName: 'name', message: 'Essai PLAT-1893 : le code de EssaiCode a tourné' }]
           }
   - name: une
     instanceOf: EssaiCode:Note
